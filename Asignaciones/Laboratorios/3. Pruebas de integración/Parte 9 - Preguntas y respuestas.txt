@@ -1,0 +1,15 @@
+Miembros del duo:
+-Jorge Jiménez
+-Luis Gonzalez
+
+¿Qué función cumple menu.py dentro del proyecto?
+-El menu cumple la función de tener los productos y con sus precios, y también identificar si no existe alguno.
+
+¿Por qué facturacion.py necesita importar una función de menu.py?
+-Necesita importar lo de "obtener_precio" para así poder identificar el precio de cada producto y así sacar el subtotal si se compra más de uno.
+
+¿Qué sucede cuando se intenta comprar un producto que no existe?
+-Entonces se identifica el error en menu.py, avisando que eso no existe, y termina ahi.
+
+¿Por qué consideran que las pruebas realizadas comprueban la integración de todos los módulos?
+-Porque cada módulo está conectado con el otro... osea, caja.py utiliza facturacion.py para calcular el subtotal, y facturacion.py utiliza menu.py para obtener el precio del producto. LUEGO esa información regresa a caja.py para calcular el impuesto y el cambio. Así las pruebas comprueban que todos funcionan bien juntos y que, si hay algún error en el proceso, se pueda detectar y avisar, terminando ahi.
